@@ -1,1 +1,3 @@
-# .github
+# *When You Stop Being Available, Everything Changes | Master Shi Heng Yi*
+## *Discover the Shaolin wisdom of Master Shi Heng Yi — learn why silence, boundaries, and self-respect awaken real peace and strength. Stop giving everything to everyone. Choose peace, preserve energy, and watch your life shift toward alignment.* [More details…](https://spiritualkhazaana.com/web-stories/when-you-stop-being-available-everything-changes/)
+## #stopbeingavailable #MasterShiHengYi #InnerPeace #Boundaries #boundariesandbalance #SelfAwareness #Mindfulness #SpiritualGrowth #ShaolinWisdom #SelfRespect #SelfWorth #SpiritualAwakening #MotivationalStory #EnergyHealing #InnerPeace #LifeTransformation #WhenYouStopBeingAvailable
